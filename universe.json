@@ -1,0 +1,360 @@
+{
+ "builtAt": "2026-12-15T03:22:08.194Z",
+ "tokens": [
+  {
+   "id": "doublezero",
+   "symbol": "2Z",
+   "name": "DoubleZero",
+   "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 8
+  },
+  {
+   "id": "arcium",
+   "symbol": "ARX",
+   "name": "Arcium",
+   "mint": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+   "exchanges": [
+    "upbit",
+    "bithumb"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "name": "Moonbirds",
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "bless-2",
+   "symbol": "BLESS",
+   "name": "Bless",
+   "mint": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S",
+   "exchanges": [
+    "bithumb"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "bubblemaps",
+   "symbol": "BMT",
+   "name": "Bubblemaps",
+   "mint": "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "collector-crypt",
+   "symbol": "CARDS",
+   "name": "Collector Crypt",
+   "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+   "exchanges": [
+    "upbit",
+    "bithumb"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "doodles",
+   "symbol": "DOOD",
+   "name": "Doodles",
+   "mint": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "name": "FIGHT",
+   "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+   "exchanges": [
+    "bithumb"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "stepn",
+   "symbol": "GMT",
+   "name": "GMT",
+   "mint": "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "io",
+   "symbol": "IO",
+   "name": "io.net",
+   "mint": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 8
+  },
+  {
+   "id": "jito-governance-token",
+   "symbol": "JTO",
+   "name": "Jito",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "jupiter-exchange-solana",
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "kamino",
+   "symbol": "KMNO",
+   "name": "Kamino",
+   "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "solayer",
+   "symbol": "LAYER",
+   "name": "Solayer",
+   "mint": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "magic-eden",
+   "symbol": "ME",
+   "name": "Magic Eden",
+   "mint": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "name": "Meteora",
+   "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "name": "MetaDAO",
+   "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "cat-in-a-dogs-world",
+   "symbol": "MEW",
+   "name": "cat in a dogs world",
+   "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 5
+  },
+  {
+   "id": "moo-deng",
+   "symbol": "MOODENG",
+   "name": "Moo Deng",
+   "mint": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "name": "Metaplex",
+   "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+   "exchanges": [
+    "upbit",
+    "bithumb"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "orca",
+   "symbol": "ORCA",
+   "name": "Orca",
+   "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "pudgy-penguins",
+   "symbol": "PENGU",
+   "name": "Pudgy Penguins",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "perle",
+   "symbol": "PRL",
+   "name": "Perle",
+   "mint": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+   "exchanges": [
+    "upbit",
+    "bithumb"
+   ],
+   "decimals": 8
+  },
+  {
+   "id": "pump-fun",
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "pyth-network",
+   "symbol": "PYTH",
+   "name": "Pyth Network",
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "raydium",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "name": "Sanctum",
+   "mint": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+   "exchanges": [
+    "upbit",
+    "bithumb"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "seeker",
+   "symbol": "SKR",
+   "name": "Seeker",
+   "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "solstice",
+   "symbol": "SLX",
+   "name": "Solstice",
+   "mint": "SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "sonic-svm",
+   "symbol": "SONIC",
+   "name": "Sonic SVM",
+   "mint": "SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "soon-2",
+   "symbol": "SOON",
+   "name": "SOON",
+   "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 9
+  },
+  {
+   "id": "official-trump",
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "wormhole",
+   "symbol": "W",
+   "name": "Wormhole",
+   "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "humidifi",
+   "symbol": "WET",
+   "name": "HumidiFi",
+   "mint": "WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  },
+  {
+   "id": "dogwifcoin",
+   "symbol": "WIF",
+   "name": "dogwifhat",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "exchanges": [
+    "upbit"
+   ],
+   "decimals": 6
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KRW Exit: the better way from a Solana token to won</title>
+<meta name="description" content="Swap on Solana first, or deposit to a Korean exchange? Compare the won you actually receive.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23101a2b%22/%3E%3Cpath d=%22M6 10l5 13 5-11 5 11 5-13M5 16h22%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.6%22/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">KRW Exit</a>
+  <p>For Solana holders who cash out in Korea</p>
+</header>
+<main>
+  <section class="ask" aria-label="What are you selling?">
+    <h1>Which way out pays more won?</h1>
+    <form id="form">
+      <label>Token <select id="token"></select></label>
+      <label>Amount <input id="amount" inputmode="decimal" autocomplete="off" required></label>
+      <div class="sizes" role="group" aria-label="Quick sizes in US dollars">
+        <button type="button" data-usd="500">$500</button><button type="button" data-usd="2000">$2,000</button><button type="button" data-usd="10000">$10,000</button>
+      </div>
+      <button class="go" type="submit">Compare</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="result" hidden>
+    <div id="verdict" class="verdict"><h2></h2><p></p></div>
+    <div class="lanes">
+      <article id="lane-swap"><h3>Swap on Solana, then cash out USDC</h3><p class="net"></p><ol></ol></article>
+      <article id="lane-deposit"><h3>Deposit the token, then sell it</h3><p class="net"></p><ol></ol></article>
+    </div>
+    <div class="odds">
+      <h3>Will the gap survive the wait?</h3>
+      <div id="strip" role="img"></div>
+      <p id="oddstext"></p>
+    </div>
+    <p id="sources" class="fine"></p>
+  </section>
+
+  <details class="settings">
+    <summary>Fees and waiting time</summary>
+    <div>
+      <label>Upbit fee % <input id="fee-upbit" type="number" step="0.01" min="0" value="0.05"></label>
+      <label>Bithumb fee % <input id="fee-bithumb" type="number" step="0.01" min="0" value="0.25"></label>
+      <label>Minutes from sending to selling <input id="wait" type="number" step="1" min="1" max="240" value="10"></label>
+    </div>
+    <p class="fine">These are starting assumptions. Enter the rates on your own account.</p>
+  </details>
+
+  <section>
+    <h2>Check a wallet</h2>
+    <form id="wform"><label>Solana address <input id="wallet" autocomplete="off" spellcheck="false" placeholder="Paste a public address"></label><button type="submit">Find tokens</button></form>
+    <p id="wstatus" class="fine" role="status" aria-live="polite">Read-only. Nothing is signed and nothing is stored.</p>
+    <ul id="holdings"></ul>
+  </section>
+
+  <section id="boardsec" hidden>
+    <h2>Every token, same size</h2>
+    <p id="boardnote" class="fine"></p>
+    <div class="scroll"><table><thead><tr><th>Token</th><th class="n">Swap first</th><th class="n">Deposit token</th><th class="n">Difference</th><th class="n">Solana price impact</th><th class="n">Odds it holds</th><th>Call</th></tr></thead><tbody id="board"></tbody></table></div>
+  </section>
+
+  <section class="notes">
+    <h2>What this does not know</h2>
+    <ul>
+      <li>Whether an exchange is taking deposits right now. Korean prices more than 3% above Solana often mean it is not. Check the exchange's deposit page before sending.</li>
+      <li>Which networks your exchange accepts. Always confirm it takes the Solana version of the token.</li>
+      <li>Your taxes, withdrawal limits and transfer-rule checks.</li>
+    </ul>
+    <p class="fine">An estimate, not financial advice. <span id="valid"></span></p>
+  </section>
+</main>
+<footer>Market data: <a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a>. Solana quotes: Jupiter.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
