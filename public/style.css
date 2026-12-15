@@ -1,0 +1,39 @@
+:root{--bg:#eef2f6;--card:#fff;--ink:#101a2b;--dim:#56637a;--line:#d3dbe6;--swap:#1554c7;--dep:#c9302c;--warn:#8a5a00;--warnbg:#fff1cc;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans KR",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.top,main,footer{max-width:1040px;margin:auto;padding:0 20px}
+.top{display:flex;gap:16px;align-items:baseline;padding-top:20px;flex-wrap:wrap}.top p{margin:0;color:var(--dim)}
+.brand{font-weight:700;font-size:1.15rem;color:inherit;text-decoration:none}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.1;letter-spacing:-.025em;margin:40px 0 20px;text-wrap:balance}
+h2{font-size:1.35rem;line-height:1.25;margin:0 0 8px}h3{font-size:1rem;margin:0}
+section,.settings{margin-bottom:40px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label{display:grid;gap:4px;font-size:.875rem;color:var(--dim)}
+input,select,button{font:inherit;color:var(--ink);height:46px;border:1px solid #9aa7ba;border-radius:8px;background:var(--card);padding:0 12px;max-width:100%}
+select{min-width:210px}#amount{width:190px}#wallet{width:min(460px,86vw)}
+button{cursor:pointer}button:hover{border-color:var(--ink)}
+.sizes{display:flex;gap:6px}
+.go{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600;padding:0 22px}.go:disabled{opacity:.55}
+:focus-visible{outline:3px solid #7aa5ff;outline-offset:2px}
+#status{min-height:1.6em;color:var(--dim);margin:10px 0 0}
+.verdict{padding:22px 24px;border-radius:12px 12px 0 0;color:#fff;background:var(--swap)}
+.verdict h2{font-size:clamp(1.4rem,3.4vw,2rem)}.verdict p{margin:0;max-width:65ch}
+.verdict[data-v=deposit]{background:var(--dep)}
+.verdict[data-v=check],.verdict[data-v=no-data]{background:var(--warnbg);color:#3d2800}
+.lanes{display:grid;grid-template-columns:1fr 1fr;background:var(--card)}
+.lanes article{padding:22px 24px}.lanes article+article{border-left:1px solid var(--line)}
+#lane-swap h3{color:var(--swap)}#lane-deposit h3{color:var(--dep)}
+.net{font-size:clamp(1.6rem,4.4vw,2.4rem);font-weight:700;letter-spacing:-.02em;margin:4px 0 12px}
+ol{list-style:none;margin:0;padding:0}ol li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--line);font-size:.94rem}ol li span:last-child{white-space:nowrap}
+.odds{background:var(--card);border-top:1px solid var(--line);border-radius:0 0 12px 12px;padding:20px 24px}.odds p{margin:8px 0 0;max-width:70ch}
+#strip svg{display:block;width:100%;height:auto;margin-top:10px}
+.axis{display:flex;justify-content:space-between;font-size:.82rem;color:var(--dim);gap:8px}.ask{margin-bottom:16px}
+.fine{font-size:.875rem;color:var(--dim);max-width:75ch}
+.settings summary{cursor:pointer;font-weight:600}.settings>div{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}.settings input{width:150px}
+#holdings{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.scroll{overflow-x:auto;background:var(--card);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:680px}th,td{text-align:left;padding:10px 16px;border-top:1px solid var(--line);white-space:nowrap}thead th{border:0;font-size:.875rem;font-weight:500;color:var(--dim)}.n{text-align:right}
+td button{height:auto;padding:2px 0;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.c-deposit{color:var(--dep);font-weight:600}.c-swap,.c-swap-safer{color:var(--swap)}.c-check{color:var(--warn);font-weight:600}
+.notes li{max-width:75ch;margin-bottom:6px}a{color:inherit}footer{padding-top:8px;padding-bottom:40px;font-size:.875rem;color:var(--dim)}
+@media(max-width:700px){.lanes{grid-template-columns:1fr}.lanes article+article{border-left:0;border-top:1px solid var(--line)}.verdict,.lanes article,.odds{padding-left:18px;padding-right:18px}label,select,#amount{width:100%}.go{width:100%}.settings input{width:100%}}

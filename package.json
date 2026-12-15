@@ -1,0 +1,15 @@
+{
+  "name": "krw-exit",
+  "version": "0.1.0",
+  "description": "Where does a Solana token turn into more Korean won: swap on Solana first, or deposit to a Korean exchange?",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "universe": "node scripts/build-universe.mjs",
+    "board": "node scripts/build-board.mjs",
+    "validate": "node scripts/validate-depth.mjs"
+  }
+}
